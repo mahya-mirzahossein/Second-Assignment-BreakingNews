@@ -16,6 +16,7 @@ public class News {
         this.url = url;
         this.publishedAt = publishedAt;
     }
+
     public void displayNews() {
         System.out.println("Title: "+title);
         System.out.println("Description: "+description);
@@ -27,6 +28,26 @@ public class News {
 
     public String getTitle() {
         return title;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public String getSourceName() {
+        return sourceName;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public String getUrl() {
+        return url;
+    }
+
+    public String getPublishedAt() {
+        return publishedAt;
     }
 }
 
