@@ -1,62 +1,67 @@
-# Project Title
+# Breaking News  – News Aggregator Application 📰
 
-Simple overview of use/purpose.
+The goal of this project is to become familiar with how to connect to an API, retrieve JSON data,
+and display it.
 
 ## Description
 
-An in-depth paragraph about your project and overview of use.
+This project is a news-fetching application developed in Java, which uses NewsAPI to retrieve news data.
+The information is received in JSON format, then parsed and displayed to the user. The main objective of 
+this project is to gain practical experience in connecting to external APIs and parsing JSON data within 
+the Java environment. The application provides a solid foundation for practicing object-oriented 
+programming concepts and working with real-world data.
 
 ## Getting Started
 
+To successfully complete this assignment, it is essential to learn how to manage and track changes in
+the project using Git.
+
 ### Dependencies
 
-* Describe any prerequisites, libraries, OS version, etc., needed before installing program.
-* ex. Windows 10
+To run this project, make sure the following tools and libraries are installed:
+
+- **Operating System**: Windows 10 or later
+- **Java Version**: Java 23
+- **package manager**: Gradle
+- **Version Control**: Git
+- **JSON Parsing Library**: Gson
+- **IDE**: IntelliJ IDEA
+
 
 ### Installing
 
+1. Fork the original repository to create a copy under your own GitHub account.
+2. Copy the repository URL from the "Code" section.
+3. Use the `git clone` command in Git Bash to download the project to your local machine:
+   ```bash
+   git clone URL
+4. Navigate into the project directory:
+  cd your-repo-name
+5. Create the Develop branch and switch to it:
+   git branch Develop
+   git checkout Develop
+
+   
 * How/where to download your program
+
+  You can download the program by cloning your forked repository using Git Bash, as described
+  in the steps above.
+
+
 * Any modifications needed to be made to files/folders
+
+  You need to create the News class in the AP file alongside the other existing classes.
+
 
 ### Executing program
 
 * How to run the program
-* Step-by-step bullets
-```
-code blocks for commands
-```
+  To run the project, simply open the Main class in IntelliJ and click the Run button located
+  at the top toolbar next to Current File.
+
 
 ## Help
 
-Any advise for common problems or issues.
-```
-command to run if program contains helper info
-```
+Before running the program, make sure the Gradle path is correctly set in the following location:
+File > Settings > Build, Execution, Deployment > Build Tools > Gradle
 
-## Authors
-
-Contributors names and contact info
-
-ex. Dominique Pizzie  
-ex. [@DomPizzie](https://twitter.com/dompizzie)
-
-## Version History
-
-* 0.2
-    * Various bug fixes and optimizations
-    * See [commit change]() or See [release history]()
-* 0.1
-    * Initial Release
-
-## License
-
-This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
-
-## Acknowledgments
-
-Inspiration, code snippets, etc.
-* [awesome-readme](https://github.com/matiassingers/awesome-readme)
-* [PurpleBooth](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
-* [dbader](https://github.com/dbader/readme-template)
-* [zenorocha](https://gist.github.com/zenorocha/4526327)
-* [fvcproductions](https://gist.github.com/fvcproductions/1bfc2d4aecb01a834b46)

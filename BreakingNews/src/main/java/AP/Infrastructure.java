@@ -80,9 +80,6 @@ public class Infrastructure {
             News news = new News(title, description, sourceName, author, url, publishedAt);
             newsList.add(news);
         }
-        // TODO: Get the first 20 news from the articles array of the json result
-        //  and parse the information of each on of them to be mapped to News class
-        //  finally add them to newsList in this class to display them in the output
     }
 
     public void displayNewsList() {
@@ -105,7 +102,6 @@ public class Infrastructure {
         System.out.println("author : " + news.getAuthor());
         System.out.println("url : " + news.getUrl());
         System.out.println("publishedAt : " + news.getPublishedAt());
-        //  to see the full information of the news
     }
 
 }
